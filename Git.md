@@ -2,23 +2,26 @@
 
 ### Basic Git workflow
 1. You modify files in your working directory.
-2. You stage changes you want to commit. ` git add`
-3. You commit to create a snapshot and store in repository. ` git commit`
+2. You stage changes you want to commit.
+3. You commit to create a snapshot and store in repository. 
 
 ***
 
-### Git have 3 different state for your files.
+### Git have 3 different state for your files
 
 Working Directory | Staging Area | .git Repository
 ----- | ------ | -----
-Use, Create, Modify files | Staging for next commit | metadata and object database
-file: modified | file: staged | file: committed
+Create / Modify files | Staging for next commit | metadata and object database
+state: modified | state: staged | state: committed
 
 ### First time Git setup
 
-Git config settings are at 3 different levels; local, global and system.
+Git config settings are at 3 different levels: 
+* local
+* global
+* system.
 
-#### You can view all of git settings and where they are coming from:
+#### You can view all of git settings and source level:
 `$ git config --list --show-origin`
 
 #### Your identity
