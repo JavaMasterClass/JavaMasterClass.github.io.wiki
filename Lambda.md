@@ -1,5 +1,5 @@
 ### Lambda (Java 8+)
-#### Functional Interface
+ Functional Interface
 * A lambda function implements a Functional Interface
 * A functional interface:
   * have only one abstract method.
@@ -8,11 +8,18 @@
   * @FunctionalInterface may be used on functional Interface.
 
 #### Function interface examples
-
+Define functional interface
 ```Java
+@FunctionalInterface
 public interface Supplier<T> {
    T get();
 }
-
+```
+Implement
+```Java
 Supplier<String> supplier = () -> "Hello World!";
+```
+Call
+```Java
+System.out.printf("%s %s", "Output", supplier.get());
 ```
