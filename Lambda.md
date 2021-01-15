@@ -23,3 +23,7 @@ Call
 ```Java
 System.out.printf("%s %s", "Output", supplier.get());
 ```
+
+### Lambda Performance
+* Avoid Auto-boxing, Auto-unboxing
+
